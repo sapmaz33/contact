@@ -1,0 +1,138 @@
+:root {
+    --primary-color: #007bff; /* Mavi - Vurgu rengi */
+    --text-color: #333;
+    --background-color: #f4f7f6; /* Hafif gri arka plan */
+    --card-background: #ffffff; /* Kartlar için beyaz arka plan */
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Hafif gölge */
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.support-container {
+    background: var(--card-background);
+    width: 100%;
+    max-width: 650px; /* Orta büyüklükte bir sayfa genişliği */
+    margin: 40px 20px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+/* İletişim Bilgileri Bölümü */
+.contact-info {
+    margin-bottom: 30px;
+}
+
+.contact-info h2 {
+    font-size: 22px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.contact-card {
+    background-color: #f8f9fa; /* Hafif bir gri kart arka planı */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid var(--primary-color);
+}
+
+.label {
+    font-weight: 700;
+    color: #555;
+    margin: 0;
+}
+
+.contact-detail {
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-detail:hover {
+    color: #0056b3;
+}
+
+/* Önemli Not Bölümü */
+.note {
+    background-color: #fff3cd; /* Sarımsı uyarı rengi */
+    border: 1px solid #ffeeba;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    color: #856404;
+}
+
+.note h3 {
+    margin-top: 0;
+    color: #856404;
+    font-size: 18px;
+}
+
+.note p {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+footer p {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+/* Küçük Ekranlar İçin Düzenlemeler */
+@media (max-width: 600px) {
+    .support-container {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+    
+    header h1 {
+        font-size: 24px;
+    }
+
+    .contact-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .contact-detail {
+        font-size: 16px;
+    }
+}
